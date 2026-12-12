@@ -385,13 +385,13 @@ export function About() {
           <p className="text-xs text-slate-500">Built and maintained by</p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-lg mx-auto">
-          <div className="bg-white border border-slate-200 rounded-2xl p-6 text-center shadow-sm space-y-2 hover:border-purple-300 transition-colors">
-            <div className="w-12 h-12 rounded-full bg-purple-100 text-purple-700 font-bold text-base flex items-center justify-center mx-auto">
+        <div className="w-full flex justify-center items-center">
+          <div className="w-full max-w-lg bg-white border border-slate-200 rounded-2xl p-10 text-center shadow-sm space-y-4 hover:border-purple-300 transition-colors">
+            <div className="w-20 h-20 rounded-full bg-purple-100 text-purple-700 font-bold text-2xl flex items-center justify-center mx-auto">
               VM
             </div>
-            <h3 className="font-bold text-slate-900 text-base">Vraj Makwana</h3>
-            <p className="text-xs text-purple-600 font-semibold">Developer</p>
+            <h3 className="font-bold text-slate-900 text-2xl">Vraj Makwana</h3>
+            <p className="text-lg text-purple-600 font-semibold">Developer</p>
           </div>
         </div>
       </section>
